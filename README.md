@@ -1,3 +1,5 @@
+[![A0 Lite Plugin](https://api.agent-zero.ai/lite/plugins/badge.svg?repo=terminallylazy/prompt-suggestion-a0lite)](https://www.agent-zero.ai/p/lite/plugins/?repo=terminallylazy/prompt-suggestion-a0lite)
+
 # Prompt Suggestion for A0 Lite
 
 After a successful interactive reply, the plugin can show one dim follow-up in the empty composer. **Tab** turns it into an editable draft. **Esc** dismisses it. Typing your own text or recalling a previous message dismisses it too. Enter never sends a preview. After accepting, edit and send as usual. On A0 Lite 0.11.0 and later, Ctrl+Z undoes acceptance.
